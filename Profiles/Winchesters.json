@@ -1,7 +1,7 @@
 {
-  "Name": "Sam & Dean Winchester",
-  "Rank": "S2",
+  "name": "Sam & Dean Winchester",
+  "rank": "S2",
   "pfp": ".png",
-  "Description": "",
-  "Prior Hits": []
+  "description": "",
+  "prior_hits": []
 }
